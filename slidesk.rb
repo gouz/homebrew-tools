@@ -2,13 +2,13 @@ class Slidesk < Formula
     desc "Speaker companion"
     homepage "https://github.com/gouz/homebrew-tools"
 
-    version "2.29.0"
+    version "2.30.0"
     BASE_URL = "https://github.com/slidesk/slidesk/releases/download/#{version}"
 
-    MAC_ARM_SHA = "f3ff18a5d685a1425dcd4286b3270962bf4bca99a184685e5aa4919cdd4a0d24"
-    MAC_AMD_SHA = "89ef3fe8d18d75496851c380dbdd1d558c6cbe649151b53bed2e5ace617f5cfd"
-    LINUX_ARM_SHA = "939690ffde4dcbbbbb743259736a4a2fd9b48f9700f8da6929e35f5e8c68a79a"
-    LINUX_AMD_SHA = "7c4e643ad88dbcfa175f8a90add9dd2f40e4b00fe735218869a78ad194961aff"
+    MAC_ARM_SHA = "be22d4e0ba623a42b3679f352a7919afc1711265e942a1eab340bd9531c8ca24"
+    MAC_AMD_SHA = "afafc66c54fe083053ed3a39a19ac168c9791df671549a2a7eb6f9e232588898"
+    LINUX_ARM_SHA = "fd3f080975b6904ec2dfc247c7582794ea06b899e98a9c5549bb86c4d01fb98f"
+    LINUX_AMD_SHA = "e1c3803e103148b45f98b0d492063ffa29ad9bcdf3ec70530e79fb6704ffbbb8"
 
     on_macos do
         on_arm do
